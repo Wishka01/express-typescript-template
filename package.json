@@ -1,0 +1,29 @@
+{
+  "name": "express-typescript-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Plantilla Express y TypeScript con sesión, bitácora y usuarios por empresa",
+  "engines": { "node": "^24.0.0" },
+  "scripts": {
+    "dev": "node --watch --env-file=.env.development --import tsx src/index.ts",
+    "dev:demo": "node --watch src/demo.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node build/index.js",
+    "db:migrate": "node src/migrate.ts",
+    "check": "tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.15",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.0",
+    "@types/pg": "^8.16.0",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3"
+  }
+}
